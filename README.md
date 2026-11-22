@@ -28,3 +28,7 @@ My academic interests lie at the intersection of Statistics, Economics, and Busi
 -Methodology: Aggregated monthly data into annual trends; visualized Consumption vs. Unemployment.
 -Insight: Unemployment shows cyclical fluctuations with delayed peaks during recessions (e.g. 2008 Crisis).
 -Code & Chart: [View Code](./macroeconomic_trends_analysis.R) | [View Chart](./macroeconomic_chart.png)
+### 6. Multi-Product Pricing & Inventory Optimization (Operations Research)
+-Methodology: Built a mathematical model to maximize profit under demand uncertainty. Utilized a multi-dimensional Grid Search algorithm and Monte Carlo simulation (1,000 iterations) to optimize pricing constraints and evaluate sensitivity.
+-Key Insight: Identified optimal prices ($34.00 & $42.00) and evaluated a 5% Value at Risk (VaR) at $9,903.62.
+-Code & Report: [View code](./Optimization_Model_Code.ipynb.ipynb) | [Read Full Modeling Report](./Mathematical_Modeling_Report.pdf.pdf)
