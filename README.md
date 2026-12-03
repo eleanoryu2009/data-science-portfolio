@@ -32,3 +32,8 @@ My academic interests lie at the intersection of Statistics, Economics, and Busi
 -Methodology: Built a mathematical model to maximize profit under demand uncertainty. Utilized a multi-dimensional Grid Search algorithm and Monte Carlo simulation (1,000 iterations) to optimize pricing constraints and evaluate sensitivity.
 -Key Insight: Identified optimal prices ($34.00 & $42.00) and evaluated a 5% Value at Risk (VaR) at $9,903.62.
 -Code & Report: [View code](./Optimization_Model_Code.ipynb.ipynb) | [Read Full Modeling Report](./Mathematical_Modeling_Report.pdf.pdf)
+### 7. Consumer Behavior Research: Labubu WTP Analysis (Python/Statistical Modeling)
+-Methodology: Designed an original survey (N=100) and applied Ordered Logistic Regression and t-tests using Python
+-Insight: Proved that "Social Identity" (fitting in with peers) is the main driver for purchases, rather than budget or design.
+-Impact: Translated raw consumer data into actionable business marketing strategies.
+-Code: [View code](./Labubu_WTP_Analysis.ipynb)
